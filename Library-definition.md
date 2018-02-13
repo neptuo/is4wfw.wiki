@@ -1,0 +1,87 @@
+```XML
+<taglib>
+  <!-- Library name -->
+  <name>Variables library</name>
+
+  <!-- Library PHP class name -->
+  <classname>Variable</classname>
+
+  <!-- Path to php class from scripts folder -->
+  <classpath>php.libs</classpath>
+  
+  <!-- Current version -->
+  <version>1.00</version>
+  
+  <!-- Maximum count of instance on a page -->
+  <count>*</count>
+
+  <!-- Purpose of a library -->
+  <comment>
+    Knihovna pro správu proměnných systému.
+  </comment>
+  
+  <!-- Self closing tag -->
+  <tag>
+  
+    <!-- A name of the tag used inside markup -->
+    <tagname>declare</tagname>
+
+    <!-- PHP function to execute -->
+    <function>setValue</function>
+    
+    <!-- A marker for custom tag actions (no UI is generated from this tag) -->
+    <lookless>true</lookless>
+    
+    <!-- A list of attributes -->
+    <attribute>
+    
+      <!-- Attribute name inside markup -->
+      <attname>name</attname>
+
+      <!-- Whether attribute is required/implied -->
+      <attreq>required</attreq>
+
+      <!-- Default value if attribute was not specified inside markup -->
+      <attdef>false</attdef>
+
+      <!-- Documentation of attribute -->
+      <attcomment>Název proměnné, která se má nastavit.</attcomment>
+    </attribute>
+    
+    <!-- All other attributes will be assed as a special params attribute in form of associative array -->
+    <anyAttribute />
+    
+    <!-- Documentation of the tag -->
+    <comment>
+      Nastaví hodnotu proměnné s názvem 'name'.
+    </comment>
+  </tag>
+
+  <!-- A full tag with a body. This body is passed as a first argument to PHP function -->
+  <fulltag>
+    <!-- Same as &lt;tag&gt; -->
+    ...
+  </fulltag>
+
+  <!-- A custom property definition -->
+  <property>
+
+    <!-- A name of the property used inside markup -->
+  	<propname>userId</propname>
+
+    <!-- PHP function used to set a value -->
+  	<setfunction>setUserId</setfunction>
+
+    <!-- PHP function used to get a value -->
+  	<getfunction>getUserId</getfunction>
+    
+    <!-- Documentation of the property -->
+    <comment>
+      Uchovává hodnotu Id aktuálního uživatele.
+    </comment>
+  </property>
+
+  <!-- All other properties are mapped to function 'getProperty' -->
+  <anyProperty />
+</taglib>
+```
