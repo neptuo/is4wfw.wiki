@@ -1,4 +1,3 @@
-# Release guidance
 We provide two types of releases
 - Patch
 - Major
