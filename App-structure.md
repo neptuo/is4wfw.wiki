@@ -1,15 +1,15 @@
-- app _All application code. This folder is completely untouched on instances. This folder is completely replaced with updates_
+- **app** _All application code. This folder is completely untouched on instances. This folder is completely replaced with updates_
   - admin
   - data
   - scripts
   - file.php
   - index.php
   - setup.php
-- cache _All pre-computed values that can be completely rebuild_
-- logs _All applications logs in day-by-day files_
-- user _All instance content and settings goes here_
+- **cache** _All pre-computed values that can be completely rebuild_
+- **logs** _All applications logs in day-by-day files_
+- **user** _All instance content and settings goes here_
   - filesystem _Manageable file system_
   - public _User custom content. It's accessible under ~/public/...._
   - instance.inc.php _Connection to database and other instance specific configuration. If does not exist, setup.php is shown._
   - readme.txt _Instance specific notes._
-- .htaaccess _Main router._
+- **.htaccess** _Main router._
