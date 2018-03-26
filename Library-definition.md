@@ -1,3 +1,5 @@
+Here is a complete example of whats possible in tag lib definition.
+
 ```XML
 <?xml version="1.0" encoding="utf-8" ?>
 <taglib>
