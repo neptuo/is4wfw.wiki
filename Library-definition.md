@@ -32,6 +32,9 @@
         
         <!-- A marker for custom tag actions (no UI is generated from this tag) -->
         <lookless>true</lookless>
+
+        <!-- A marker for making custom tag obsolete -->
+        <obsolete />
         
         <!-- A list of attributes -->
         <attribute>
@@ -75,6 +78,9 @@
 
         <!-- PHP function used to get a value -->
         <getfunction>getUserId</getfunction>
+
+        <!-- A marker for making property obsolete -->
+        <obsolete />
         
         <!-- Documentation of the property -->
         <comment>
