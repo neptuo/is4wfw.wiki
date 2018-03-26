@@ -19,3 +19,10 @@ Version part is in format `v{major}.{patch}`.
 
 ### Type
 Type part is in format `{full|patch}` and can be optionally skipped from file name.
+
+# GitHub release
+Contains:
+- Short notes from most important implementations.
+- Updated (or compied) `install.php` script.
+- ZIP file with full application.
+- Optionally ZIP file with patch.
