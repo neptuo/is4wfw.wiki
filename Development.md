@@ -1,0 +1,1 @@
+- Default admin password for development instance is `123456`.
