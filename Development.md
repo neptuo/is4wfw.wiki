@@ -1,1 +1,2 @@
-- Default admin password for development instance is `123456`.
+- For local development we provide a docker-compose file. More at [Docker].
+- Default `admin` password for development instance is `123456`.
