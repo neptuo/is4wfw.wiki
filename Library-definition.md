@@ -50,6 +50,9 @@ Here is a complete example of whats possible in tag lib definition.
             <!-- Default value if attribute was not specified inside markup -->
             <attdef>false</attdef>
 
+            <!-- A type of the attribute value. Default value must be provided to work properly. -->
+            <atttype>string|number|bool</atttype>
+
             <!-- Documentation of attribute -->
             <attcomment>Název proměnné, která se má nastavit.</attcomment>
         </attribute>
