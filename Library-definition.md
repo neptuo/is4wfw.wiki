@@ -91,8 +91,10 @@ Here is a complete example of whats possible in tag lib definition.
         <!-- PHP function used to get a value -->
         <getfunction>getUserId</getfunction>
 
-        <!-- A marker for making property obsolete -->
-        <obsolete />
+        <!-- A marker for making custom tag obsolete -->
+        <obsolete>
+            <!-- Optional description of replacement -->
+        </obsolete>
         
         <!-- Documentation of the property -->
         <comment>
