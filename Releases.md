@@ -23,6 +23,6 @@ Type part is in format `{full|patch}` and can be optionally skipped from file na
 # GitHub release
 Contains:
 - Short notes from most important implementations.
-- Updated (or compied) `install.php` script.
+- Updated (or copied) `install.php` script.
 - ZIP file with full application.
 - Optionally ZIP file with patch.
