@@ -36,7 +36,9 @@ Here is a complete example of whats possible in tag lib definition.
         <lookless>true</lookless>
 
         <!-- A marker for making custom tag obsolete -->
-        <obsolete />
+        <obsolete>
+            <!-- Optional description of replacement -->
+        </obsolete>
         
         <!-- A list of attributes -->
         <attribute>
@@ -55,6 +57,11 @@ Here is a complete example of whats possible in tag lib definition.
 
             <!-- Documentation of attribute -->
             <attcomment>Název proměnné, která se má nastavit.</attcomment>
+
+            <!-- A marker for making custom tag obsolete -->
+            <obsolete>
+                <!-- Optional description of replacement -->
+            </obsolete>
         </attribute>
         
         <!-- All other attributes will be assed as a special params attribute in form of associative array -->
