@@ -1,2 +1,3 @@
 - For local development we provide a docker-compose file. More at [[Docker]].
+- After cloning the repository execute `./tools/AfterClone.ps1`,
 - Default `admin` password for development instance is `123456`.
