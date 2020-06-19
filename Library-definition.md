@@ -106,6 +106,10 @@ Here is a complete example of whats possible in tag lib definition.
     </property>
 
     <!-- All other properties are mapped to function 'getProperty' -->
-    <anyProperty />
+    <anyProperty>
+        <comment>
+            Uchovává hodnotu Id aktuálního uživatele.
+        </comment>
+    </anyProperty>
 </taglib>
 ```
