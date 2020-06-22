@@ -76,11 +76,28 @@ Here is a complete example of whats possible in tag lib definition.
         </comment>
     </tag>
 
+    <!-- All other tags -->
+    <anyTag>
+        <!-- PHP function to execute -->
+        <function>anything</function>
+
+        <!-- Documentation of the any tag -->
+        <comment>
+            Lorem ipsum...
+        </comment>
+    </anyTag>
+
     <!-- A full tag with a body. This body is passed as a first argument to PHP function -->
     <fulltag>
         <!-- Same as &lt;tag&gt; -->
         ...
     </fulltag>
+
+    <!-- All other full tags -->
+    <anyFulltag>
+        <!-- Same as &lt;anyTag&gt; -->
+        ...
+    </anyFulltag>
 
     <!-- A custom property definition -->
     <property>
