@@ -22,6 +22,9 @@ Here is a complete example of whats possible in tag lib definition.
     <comment>
         Knihovna pro správu proměnných systému.
     </comment>
+
+    <!-- Marks a library as disposable. Must declare method "dispose" which is called at the end of the request -->
+    <disposable />
     
     <!-- Self closing tag -->
     <tag>
