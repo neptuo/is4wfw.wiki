@@ -46,8 +46,8 @@ Here is a complete example of whats possible in tag lib definition.
             <!-- Attribute name inside markup -->
             <attname>name</attname>
 
-            <!-- Whether attribute is required/implied -->
-            <attreq>required</attreq>
+            <!-- Whether attribute is required or not. Use element only if the attribute is required. -->
+            <required />
 
             <!-- Default value if attribute was not specified inside markup -->
             <attdef>false</attdef>
