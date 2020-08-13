@@ -106,10 +106,10 @@ Here is a complete example of whats possible in tag lib definition.
         <name>userId</name>
 
         <!-- PHP function used to set a value -->
-        <setfunction>setUserId</setfunction>
+        <setFunction>setUserId</setFunction>
 
         <!-- PHP function used to get a value -->
-        <getfunction>getUserId</getfunction>
+        <getFunction>getUserId</getFunction>
 
         <!-- A marker for making custom tag obsolete -->
         <obsolete>
