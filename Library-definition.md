@@ -44,22 +44,22 @@ Here is a complete example of whats possible in tag lib definition.
         <attribute>
         
             <!-- Attribute name inside markup -->
-            <attname>name</attname>
+            <name>name</name>
 
             <!-- Whether attribute is required or not. Use element only if the attribute is required. -->
             <required />
 
             <!-- Default value if attribute was not specified inside markup -->
-            <attdef>false</attdef>
+            <default>false</default>
 
             <!-- A type of the attribute value. Default value must be provided to work properly. -->
-            <atttype>string|number|bool</atttype>
+            <type>string|number|bool</type>
 
             <!-- Whether attribute is prefix (eg. filter-*). Also direct prefix can be used (eg. filter). Use element only for prefix attributes. -->
             <prefix />
 
             <!-- Documentation of attribute -->
-            <attcomment>Název proměnné, která se má nastavit.</attcomment>
+            <comment>Název proměnné, která se má nastavit.</comment>
 
             <!-- A marker for making custom tag obsolete -->
             <obsolete>
