@@ -12,9 +12,6 @@ Here is a complete example of whats possible in tag lib definition.
     <!-- Path to php class from scripts folder -->
     <classpath>php.libs</classpath>
     
-    <!-- Current version -->
-    <version>1.00</version>
-    
     <!-- Maximum count of instance on a page -->
     <count>*</count>
 
@@ -30,7 +27,7 @@ Here is a complete example of whats possible in tag lib definition.
     <tag>
     
         <!-- A name of the tag used inside markup -->
-        <tagname>declare</tagname>
+        <name>declare</name>
 
         <!-- PHP function to execute -->
         <function>setValue</function>
