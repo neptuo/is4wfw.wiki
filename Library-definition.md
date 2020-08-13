@@ -137,8 +137,8 @@ Here is a complete example of whats possible in tag lib definition.
         <attribute>
             <!-- Same as tag attribute -->
         </attribute>
-        <features>
 
+        <features>
             <!-- Provides body for full tag written as selfclosing. -->
             <providesFullTagBody />
 
