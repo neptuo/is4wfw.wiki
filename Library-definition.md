@@ -55,8 +55,8 @@ Here is a complete example of whats possible in tag lib definition.
             <!-- A type of the attribute value. Default value must be provided to work properly. -->
             <atttype>string|number|bool</atttype>
 
-            <!-- When attribute is prefix (eg. filter-*). Also direct prefix can be used (eg. filter) -->
-            <prefix>true|false</prefix>
+            <!-- Whether attribute is prefix (eg. filter-*). Also direct prefix can be used (eg. filter). Use element only for prefix attributes. -->
+            <prefix />
 
             <!-- Documentation of attribute -->
             <attcomment>Název proměnné, která se má nastavit.</attcomment>
