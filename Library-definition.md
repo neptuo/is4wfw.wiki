@@ -32,8 +32,8 @@ Here is a complete example of whats possible in tag lib definition.
         <!-- PHP function to execute -->
         <function>setValue</function>
         
-        <!-- A marker for custom tag actions (no UI is generated from this tag) -->
-        <lookless>true</lookless>
+        <!-- A marker for custom tag actions (no UI is generated from this tag). Use the element only when the tag is lookless. -->
+        <lookless />
 
         <!-- A marker for making custom tag obsolete -->
         <obsolete>
