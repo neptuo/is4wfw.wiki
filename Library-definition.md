@@ -131,5 +131,29 @@ Here is a complete example of whats possible in tag lib definition.
             Uchovává hodnotu Id aktuálního uživatele.
         </comment>
     </anyProperty>
+    <decorator>
+
+        <!-- PHP function to execute -->
+        <function>provideBodyById</function>
+
+        <!-- List of attributes -->
+        <attribute>
+            <!-- Same as tag attribute -->
+        </attribute>
+        <features>
+
+            <!-- Provides body for full tag written as selfclosing. -->
+            <providesFullTagBody />
+
+            <!-- Has access to decorated tag attributes and can modify them. -->
+            <modifiesAttributes />
+
+            <!-- Can decide whether the inner tag will execute. -->
+            <conditionsExecution />
+        </features>
+
+        <!-- Documentation of the decorator -->
+        <comment>Poskytuje obsah těla pro párový tag ze šablony.</comment>
+    </decorator>
 </taglib>
 ```
