@@ -103,7 +103,7 @@ Here is a complete example of whats possible in tag lib definition.
     <property>
 
         <!-- A name of the property used inside markup -->
-        <propname>userId</propname>
+        <name>userId</name>
 
         <!-- PHP function used to set a value -->
         <setfunction>setUserId</setfunction>
