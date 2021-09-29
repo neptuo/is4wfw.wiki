@@ -6,12 +6,6 @@ Here is a complete example of whats possible in tag lib definition.
     <!-- Library name -->
     <name>Variables library</name>
 
-    <!-- Library PHP class name -->
-    <classname>Variable</classname>
-
-    <!-- Path to php class from scripts folder -->
-    <classpath>php.libs</classpath>
-    
     <!-- Maximum count of instance on a page -->
     <count>*</count>
 
