@@ -7,6 +7,7 @@
   - setup.php
 - **cache** _All pre-computed values that can be completely rebuild_
 - **logs** _All applications logs in day-by-day files_
+- **modules** _Installed modules per folder_
 - **user** _All instance content and settings goes here_
   - filesystem _Manageable file system_
   - public _User custom content. It's accessible under ~/public/...._
