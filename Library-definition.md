@@ -6,6 +6,9 @@ Here is a complete example of whats possible in tag lib definition.
     <!-- Library name -->
     <name>Variables library</name>
 
+    <!-- PHP class namespace -->
+    <namespace>is4wfw\libs</namespace>
+
     <!-- Maximum count of instance on a page -->
     <count>*</count>
 
