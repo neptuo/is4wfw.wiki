@@ -1,1 +1,1 @@
-Welcome to the PHP-WebFramework wiki!
+Welcome to the is4wfw wiki!
