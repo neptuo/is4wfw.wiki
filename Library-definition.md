@@ -2,9 +2,7 @@ Here is a complete example of whats possible in tag lib definition.
 
 ```XML
 <?xml version="1.0" encoding="utf-8" ?>
-<taglib>
-    <!-- Library name -->
-    <name>Variables library</name>
+<taglib xmlns="http://schemas.neptuo.com/xsd/is4wfw/taglib.xsd">
 
     <!-- PHP class namespace -->
     <namespace>is4wfw\libs</namespace>
@@ -50,7 +48,7 @@ Here is a complete example of whats possible in tag lib definition.
             <default>false</default>
 
             <!-- A type of the attribute value. Default value must be provided to work properly. -->
-            <type>string|number|bool</type>
+            <type preferPropertyReference="true">string|number|bool|propertyReference</type>
 
             <!-- Whether attribute is prefix (eg. filter-*). Also direct prefix can be used (eg. filter). Use element only for prefix attributes. -->
             <prefix />
