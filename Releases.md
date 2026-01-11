@@ -26,3 +26,9 @@ Contains:
 - Updated (or copied) `install.php` script.
 - ZIP file with full application.
 - Optionally ZIP file with patch.
+
+# Worklow
+1. Create (and push) git tag
+2. Pack release with `.\tools\Pack.ps1 v342.7`
+3. Create and push docker image `.\tools\Build-Docker.ps1 v342.7 -push`
+4. Create GitHub release and upload zips
